@@ -1,4 +1,4 @@
-# Learning Goalz
+# Learning Goals
 
 - Strengthen my HTML and CSS fundamentals.
 - Learn JavaScript through small projects.
